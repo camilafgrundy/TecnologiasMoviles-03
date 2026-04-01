@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Seguimiento</string>
+    <string name="mostrar">Mostrar</string>
+    <string name="title_activity_cuarta_actividad">CuartaActividad</string>
+    <string name="tab_text_1">Tab 1</string>
+    <string name="tab_text_2">Tab 2</string>
+    <string name="open_drawer">Abrir menú</string>
+    <string name="close_drawer">Cerrar menú</string>
+</resources>
